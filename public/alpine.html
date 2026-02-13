@@ -1,0 +1,42 @@
+<html>
+    <head>
+        <title>Alpine.js</title>
+        <link rel="stylesheet" href="styles.css">
+
+        <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    </head>
+    <body>
+        <!-- <div x-data="{message: 'Murad'}">
+            <span>Hello <span x-text="message">Hello </span></span>
+        </div> -->
+
+
+        <!-- <div x-data="{year: new Date().getFullYear()}">
+
+            Copyright &copy; <span x-text="year"></span>
+        </div> -->
+
+        <!-- <div x-data="{show : true}">
+            <button class="bg-gray-400 p-2 shadow-2xl"
+                x-on:click="show = !show"
+            >Show Message</button>
+            <p x-show="show">This message is shown</p>
+        </div> -->
+
+
+        <!-- <div x-data="{success: false}">
+            <p x-bind:class="success ? 'bg-green-200' : 'bg-red-200'" >An alert here!</p>
+        </div> -->
+    
+        <div x-data="{name:''}">
+            <input 
+            class="border mt-1 ml-1"
+             type="text"
+              placeholder="Write your name here"
+              x-model="name"
+              >
+        
+            <p x-bind:class="name.length > 0 ? 'hidden' : 'block'" class="text-red-500 mt-1 text-sm">This Field Is Required</p>
+        </div>
+    </body>
+</html>

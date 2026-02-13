@@ -1,0 +1,51 @@
+<html>
+    <head>
+        <title>Tailwind CSS</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body class="antialiased bg-zinc-50 text-zinc-800">
+        <nav class="px-10 py-4"> 
+            <ul class="flex gap-10 justify-end text-sm">
+                <li>
+                    <a class="hover:underline " href="#">Dashboard</a>
+                </li>
+                <li>
+                    <a class="hover:underline" href="#">Bookmarks</a>
+                </li>
+                <li>
+                   <button class="hover:underline">Logout</button>
+                </li>
+                </ul>
+        </nav>
+
+        <main class="p-8">
+            <h1 class="text-4xl font-bold text-amber-500">Dashboard</h1>
+
+            <p class="mt-1"> Discover roles worth your skills:</p>
+            <input class="shadow-sm rounded-md border foucs:outline-none border-zinc-300 mt-5 px-5 py-2 w-full" type="text" placeholder="Search for a role" ">
+        
+            <div class="mt-8">
+                <div class="bg-white rounded-md p-6 shadow-sm border border-zinc-300">
+                   <div class="flex flex-row-reverse justify-between items-center">
+                    <button>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0Z" />
+                          </svg>
+                    </button>
+                    
+                      
+                    <p class="text-sm text-amber-600">Almosafer</p>
+                </div>
+                    <p class="text-semibold text-xl mt-1">Full-stack Developer</p>
+                    <p class="flex gap-1 text-sm text-zinc-800 mt-2">
+                        <span>Remote</span>
+                        <span>&middot;</span>
+                        <span>Full-time</span>
+                    </p>
+                    <button class="bg-amber-600 text-white rounded-md px-4 py-1 mt-2">View Details</button>
+                </div>
+
+            </div>
+        </main>
+    </body>
+</html> 
